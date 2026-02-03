@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>PT Gemah Patria Bahari Bakti - Crew Agency & Maritime Training Resmi Surabaya</title>
+    <meta name="description" content="Agen kru kapal & lembaga pelatihan maritim terpercaya di Surabaya. BST, SCRB, MC, AFF, MFA, SAT, MEFA. Sertifikat resmi KEMENHUB. WA 0813-3667-7024">
+    <meta name="keywords" content="crew kapal Surabaya, agen pelaut, pelatihan BST, maritime training, kursus maritim, sertifikat pelaut, lowongan awak kapal, agen kru kapal Surabaya">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gemahpatriabahari.com">
+    <meta property="og:title" content="PT Gemah Patria Bahari Bakti - Crew Agency & Maritime Training">
+    <meta property="og:description" content="Rekrutmen awak kapal & pelatihan BST, SCRB, MFA resmi. Sertifikat cepat & diakui internasional.">
+    <meta property="og:image" content="https://gemahpatriabahari.com/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://gemahpatriabahari.com">
+    <meta property="twitter:title" content="PT Gemah Patria Bahari Bakti - Crew Agency">
+    <meta property="twitter:description" content="Agen kru kapal & pelatihan maritim terpercaya di Surabaya">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚓</text></svg>">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TravelAgency",
+      "name": "PT Gemah Patria Bahari Bakti",
+      "image": "https://gemahpatriabahari.com/logo.jpg",
+      "telephone": "+6281336677024",
+      "email": "gemahpatriabahari@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jl. Tenggilis Utara V No.1 RT/RW 01/04",
+        "addressLocality": "Tenggilis Mejoyo",
+        "addressRegion": "Surabaya",
+        "postalCode": "60299",
+        "addressCountry": "ID"
+      },
+      "url": "https://gemahpatriabahari.com",
+      "description": "Crew agency dan lembaga pelatihan maritim resmi untuk awak kapal di Surabaya",
+      "priceRange": "$$",
+      "sameAs": [
+        "https://www.instagram.com/gemahpatriabahari"
+      ]
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --navy: #0a1a3c;
+            --gold: #e3b23c;
+            --light: #f8f9fc;
+            --white: #ffffff;
+            --gray: #6b7280;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--light);
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: var(--navy);
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header-logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+        }
+        
+        header h1 {
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            line-height: 1.3;
+        }
+        
+        .header-tagline {
+            font-size: 11px;
+            font-weight: 400;
+            opacity: 0.9;
+            color: var(--gold);
+        }
+        
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 15px;
+        }
+        
+        nav a:hover {
+            color: var(--gold);
+        }
+        
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 28px;
+            cursor: pointer;
+            padding: 5px;
+        }
+        
+        .hero {
+            background: 
+                linear-gradient(135deg, rgba(10, 26, 60, 0.88), rgba(26, 58, 108, 0.78)), 
+                url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=1920&q=80'),
+                linear-gradient(135deg, #0a1a3c, #1a3a6c);
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 140px 5% 120px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                repeating-linear-gradient(
+                    45deg,
+                    transparent,
+                    transparent 35px,
+                    rgba(227, 178, 60, 0.03) 35px,
+                    rgba(227, 178, 60, 0.03) 70px
+                );
+            z-index: 1;
+            pointer-events: none;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center, transparent 20%, rgba(10, 26, 60, 0.3) 80%);
+            z-index: 1;
+            pointer-events: none;
+        }
+        
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 100px;
+            background: linear-gradient(to bottom, transparent, var(--light));
+            z-index: 1;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        
+        .hero .subtitle {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--gold);
+            font-weight: 600;
+        }
+        
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+        
+        .btn-primary, .btn-secondary {
+            display: inline-block;
+            padding: 14px 32px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: all 0.3s;
+            margin: 0 10px;
+            font-size: 16px;
+        }
+        
+        .btn-primary {
+            background-color: var(--gold);
+            color: var(--navy);
+        }
+        
+        .btn-primary:hover {
+            background-color: #d4a52f;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(227, 178, 60, 0.4);
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        
+        .btn-secondary:hover {
+            background-color: white;
+            color: var(--navy);
+        }
+        
+        .values {
+            background: white;
+            padding: 80px 5%;
+            text-align: center;
+        }
+        
+        .values h3 {
+            font-size: 36px;
+            color: var(--navy);
+            margin-bottom: 50px;
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .value-item {
+            padding: 30px 20px;
+        }
+        
+        .value-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        
+        .value-item h4 {
+            color: var(--navy);
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .value-item p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        
+        .section {
+            padding: 80px 5%;
+        }
+        
+        .section h3 {
+            color: var(--navy);
+            font-size: 36px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .section-intro {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 50px;
+            color: var(--gray);
+            font-size: 18px;
+        }
+        
+        .services, .training {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .card {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            border-top: 4px solid var(--gold);
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .card h4 {
+            color: var(--navy);
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+        
+        .card p {
+            color: var(--gray);
+            font-size: 15px;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .gallery-item {
+            position: relative;
+            height: 250px;
+            border-radius: 12px;
+            overflow: hidden;
+            background: linear-gradient(135deg, var(--navy), var(--gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+        }
+        
+        .registration {
+            background: linear-gradient(135deg, var(--navy), #0d2454);
+            color: white;
+            padding: 80px 5%;
+        }
+        
+        .registration h3 {
+            color: white;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .form-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.1);
+            padding: 40px;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border-radius: 8px;
+            border: none;
+            font-size: 15px;
+            font-family: inherit;
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .form-submit {
+            background-color: var(--gold);
+            color: var(--navy);
+            padding: 14px 40px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s;
+        }
+        
+        .form-submit:hover {
+            background-color: #d4a52f;
+            transform: translateY(-2px);
+        }
+        
+        .contact {
+            background-color: white;
+            padding: 80px 5%;
+        }
+        
+        .contact-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: start;
+            gap: 15px;
+        }
+        
+        .contact-icon {
+            font-size: 28px;
+            color: var(--gold);
+        }
+        
+        .contact-item h4 {
+            color: var(--navy);
+            margin-bottom: 5px;
+        }
+        
+        .contact-item p, .contact-item a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        
+        .contact-item a:hover {
+            color: var(--navy);
+        }
+        
+        footer {
+            background-color: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 30px 5%;
+        }
+        
+        footer p {
+            opacity: 0.8;
+        }
+        
+        /* WhatsApp Floating Button */
+        .wa-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 32px;
+            box-shadow: 2px 2px 15px rgba(37, 211, 102, 0.5);
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        
+        .wa-float:hover {
+            background-color: #128C7E;
+            transform: scale(1.1);
+            box-shadow: 2px 2px 25px rgba(37, 211, 102, 0.7);
+        }
+        
+        @media (max-width: 768px) {
+            .header-logo {
+                gap: 10px;
+            }
+            
+            .logo-img {
+                width: 45px;
+                height: 45px;
+            }
+            
+            header h1 {
+                font-size: 14px;
+            }
+            
+            .header-tagline {
+                font-size: 9px;
+            }
+            
+            .menu-toggle {
+                display: block;
+            }
+            
+            nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background-color: var(--navy);
+                flex-direction: column;
+                padding: 20px;
+                gap: 15px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            }
+            
+            nav.active {
+                display: flex;
+            }
+            
+            .hero h2 {
+                font-size: 32px;
+            }
+            
+            .hero p {
+                font-size: 16px;
+            }
+            
+            .btn-primary, .btn-secondary {
+                display: block;
+                margin: 10px 0;
+            }
+            
+            .section h3 {
+                font-size: 28px;
+            }
+            
+            .form-container {
+                padding: 25px;
+            }
+            
+            .wa-float {
+                width: 55px;
+                height: 55px;
+                font-size: 28px;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/6281336677024?text=Halo%20PT%20Gemah%20Patria%20Bahari%20Bakti%2C%20saya%20tertarik%20dengan%20layanan%20Anda" class="wa-float" target="_blank" title="Chat WhatsApp" aria-label="Chat via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <header>
+        <div class="header-logo">
+            <svg class="logo-img" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo PT Gemah Patria Bahari Bakti">
+                <circle cx="100" cy="100" r="95" fill="none" stroke="#e3b23c" stroke-width="4"/>
+                <circle cx="100" cy="100" r="88" fill="none" stroke="#e3b23c" stroke-width="2"/>
+                <polygon points="100,25 103,35 113,35 105,42 108,52 100,45 92,52 95,42 87,35 97,35" fill="#e3b23c"/>
+                <polygon points="85,30 87,37 94,37 88,42 90,49 85,44 80,49 82,42 76,37 83,37" fill="#e3b23c"/>
+                <polygon points="115,30 117,37 124,37 118,42 120,49 115,44 110,49 112,42 106,37 113,37" fill="#e3b23c"/>
+                <circle cx="100" cy="100" r="55" fill="none" stroke="#e3b23c" stroke-width="8"/>
+                <rect x="96" y="50" width="8" height="15" fill="#e3b23c"/>
+                <rect x="96" y="135" width="8" height="15" fill="#e3b23c"/>
+                <rect x="135" y="96" width="15" height="8" fill="#e3b23c"/>
+                <rect x="50" y="96" width="15" height="8" fill="#e3b23c"/>
+                <rect x="125" y="68" width="12" height="8" fill="#e3b23c" transform="rotate(45 131 72)"/>
+                <rect x="63" y="68" width="12" height="8" fill="#e3b23c" transform="rotate(-45 69 72)"/>
+                <rect x="125" y="124" width="12" height="8" fill="#e3b23c" transform="rotate(-45 131 128)"/>
+                <rect x="63" y="124" width="12" height="8" fill="#e3b23c" transform="rotate(45 69 128)"/>
+                <path d="M 70 110 L 75 95 L 85 90 L 115 90 L 125 95 L 130 110 L 135 115 L 65 115 Z" fill="#e3b23c"/>
+                <rect x="90" y="95" width="8" height="12" fill="#0a1a3c"/>
+                <rect x="102" y="95" width="8" height="12" fill="#0a1a3c"/>
+                <rect x="85" y="100" width="4" height="8" fill="#0a1a3c"/>
+                <rect x="111" y="100" width="4" height="8" fill="#0a1a3c"/>
+                <circle cx="120" cy="105" r="2" fill="white"/>
+                <path d="M 60 120 Q 70 115 80 120 Q 90 125 100 120 Q 110 115 120 120 Q 130 125 140 120" 
+                      fill="none" stroke="#0a1a3c" stroke-width="3"/>
+                <path d="M 60 128 Q 70 123 80 128 Q 90 133 100 128 Q 110 123 120 128 Q 130 133 140 128" 
+                      fill="none" stroke="#0a1a3c" stroke-width="3"/>
+                <path d="M 60 136 Q 70 131 80 136 Q 90 141 100 136 Q 110 131 120 136 Q 130 141 140 136" 
+                      fill="none" stroke="#0a1a3c" stroke-width="2"/>
+            </svg>
+            <div>
+                <h1>PT. Gemah Patria Bahari Bakti</h1>
+                <div class="header-tagline">Crew Agency & Maritime Training Provider</div>
+            </div>
+        </div>
+        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle Menu" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav id="mainNav" role="navigation">
+            <a href="#home">Home</a>
+            <a href="#about">Tentang</a>
+            <a href="#services">Crew Agency</a>
+            <a href="#training">Training</a>
+            <a href="#gallery">Galeri</a>
+            <a href="#verify">Verifikasi</a>
+            <a href="#register">Daftar</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-pattern"></div>
+            <div class="hero-content">
+                <div class="subtitle">🚢 Crew Agency Resmi & Training Provider Terpercaya</div>
+                <h2>Wujudkan Karir Global Anda di Industri Maritim</h2>
+                <p>Penempatan crew kapal internasional & pelatihan teknik engineering berkualitas tinggi dengan sertifikasi resmi KEMENHUB.</p>
+                <a class="btn-primary" href="#register">Daftar Sekarang</a>
+                <a class="btn-secondary" href="https://wa.me/6281336677024" target="_blank">Hubungi Kami</a>
+            </div>
+        </section>
+
+        <section class="values" id="about">
+            <h3>Mengapa Memilih Kami?</h3>
+            <div class="values-grid">
+                <div class="value-item">
+                    <div class="value-icon">✓</div>
+                    <h4>Terdaftar Resmi</h4>
+                    <p>Legal & terpercaya</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">🌍</div>
+                    <h4>Karir Global</h4>
+                    <p>Peluang internasional</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">🎓</div>
+                    <h4>Sertifikasi Resmi</h4>
+                    <p>Standar KEMENHUB</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">🔒</div>
+                    <h4>Sertifikat Terverifikasi</h4>
+                    <p>Cek keaslian online</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">🤝</div>
+                    <h4>Amanah & Transparan</h4>
+                    <p>Proses jelas & jujur</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">👨‍🏫</div>
+                    <h4>Instruktur Profesional</h4>
+                    <p>Berpengalaman di bidangnya</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="services">
+            <h3>Layanan Crew Agency</h3>
+            <p class="section-intro">Kami menyediakan layanan rekrutmen dan penempatan crew kapal untuk berbagai jenis vessel dengan proses yang profesional dan transparan.</p>
+            <div class="services">
+                <div class="card">
+                    <h4>🚢 Rekrutmen Crew Tanker</h4>
+                    <p>Penempatan untuk Oil Tanker, Chemical Tanker, dan LNG Carrier dengan perusahaan pelayaran internasional terkemuka.</p>
+                </div>
+                <div class="card">
+                    <h4>📦 Cargo & Bulk Carrier</h4>
+                    <p>Rekrutmen untuk General Cargo, Container Ship, dan Bulk Carrier. Posisi Deck, Engine, dan Catering Department.</p>
+                </div>
+                <div class="card">
+                    <h4>🚤 Tugboat & Offshore</h4>
+                    <p>Penempatan crew untuk Tugboat, Supply Vessel, dan Offshore Support Vessel di perairan domestik dan internasional.</p>
+                </div>
+                <div class="card">
+                    <h4>📋 Dokumen & Sertifikasi</h4>
+                    <p>Pengurusan lengkap dokumen maritime: CoC, CoP, STCW, BST, Medical, Passport, Seaman Book sesuai regulasi.</p>
+                </div>
+                <div class="card">
+                    <h4>🎯 Career Guidance</h4>
+                    <p>Konsultasi karir, interview preparation, dan tips sukses bekerja di kapal untuk memaksimalkan peluang Anda.</p>
+                </div>
+                <div class="card">
+                    <h4>🌐 Penempatan Global</h4>
+                    <p>Koneksi dengan perusahaan pelayaran di Singapura, Eropa, Timur Tengah, dan seluruh dunia.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background: white;" id="training">
+            <h3>Program Pelatihan Maritim</h3>
+            <p class="section-intro">Training komprehensif untuk meningkatkan kompetensi teknik Anda di bidang maritime engineering dan automation industry dengan sertifikasi resmi.</p>
+            <div class="training">
+                <div class="card">
+                    <h4>🛟 Basic Safety Training (BST)</h4>
+                    <p>Pelatihan keselamatan dasar sesuai standar STCW: Personal Survival, Fire Fighting, First Aid, Personal Safety.</p>
+                </div>
+                <div class="card">
+                    <h4>⚙️ PLC & Automation</h4>
+                    <p>Training PLC dari dasar hingga advanced. Pemrograman Siemens, Mitsubishi, Allen Bradley. Aplikasi untuk industri dan marine.</p>
+                </div>
+                <div class="card">
+                    <h4>⚡ ETO Marine Training</h4>
+                    <p>Electrical Technical Officer training lengkap: power distribution, motor control, navigation equipment, dan troubleshooting.</p>
+                </div>
+                <div class="card">
+                    <h4>🔧 Engine Room Troubleshooting</h4>
+                    <p>Real-case fault finding untuk Main Engine, Auxiliary Engine, Boiler, dan sistem-sistem pendukung lainnya.</p>
+                </div>
+                <div class="card">
+                    <h4>🎛️ Instrumentation & Control</h4>
+                    <p>Sensor, transmitter, control valve, dan sistem kontrol proses untuk aplikasi marine dan industrial.</p>
+                </div>
+                <div class="card">
+                    <h4>🔌 Electrical Marine System</h4>
+                    <p>Sistem kelistrikan kapal: generator, switchboard, motor, lighting, emergency system, dan safety equipment.</p>
+                </div>
+                <div class="card">
+                    <h4>📊 SCADA & HMI Programming</h4>
+                    <p>Desain dan programming SCADA system, HMI interface, dan integrasi dengan PLC untuk monitoring dan kontrol.</p>
+                </div>
+                <div class="card">
+                    <h4>🚢 Marine Superintendent</h4>
+                    <p>Pengawas operasional kapal, ISM Code, vetting inspeksi, ship performance monitoring, dan marine management.</p>
+                </div>
+                <div class="card">
+                    <h4>📦 Marine Cargo Survey</h4>
+                    <p>Inspeksi muatan, draft survey, ullage calculation, damage survey, dan cargo securing compliance.</p>
+                </div>
+                <div class="card">
+                    <h4>📋 Logistics Management</h4>
+                    <p>Supply chain, warehousing, shipping logistics, documentation (B/L, manifest), dan distribution planning.</p>
+                </div>
+                <div class="card">
+                    <h4>🔍 Marine Accident Investigation</h4>
+                    <p>Root cause analysis, human error HFACS, evidence collection, interview technique, safety recommendation.</p>
+                </div>
+                <div class="card">
+                    <h4>🛡️ Marine Safety Management</h4>
+                    <p>Risk assessment, permit to work, emergency response, safety culture, dan safety audit sesuai ISM & SOLAS.</p>
+                </div>
+                <div class="card">
+                    <h4>🚛 Supply Chain Management</h4>
+                    <p>Demand forecasting, supplier management, procurement strategy, fleet optimization, dan digital supply chain.</p>
+                </div>
+                <div class="card">
+                    <h4>☢️ IMDG Code (PM 16/2021)</h4>
+                    <p>Sertifikasi penanganan barang berbahaya di kapal & pelabuhan. Packaging, labeling, segregation, EmS & MFAG.</p>
+                </div>
+                <div class="card">
+                    <h4>⚓ IMSBC Code (PM 6/2021)</h4>
+                    <p>Keamanan pemuatan solid bulk cargo: TML, FMP, moisture test, cargo schedule, hazard classification.</p>
+                </div>
+                <div class="card">
+                    <h4>🚤 Towing Master</h4>
+                    <p>Operator penarik kapal/barge: tug operation, towline management, maneuvering technique, emergency towing.</p>
+                </div>
+                <div class="card">
+                    <h4>🏢 Kepelabuhanan Tipe A & B</h4>
+                    <p>Kompetensi manajemen pelabuhan: regulasi, terminal operation, ISPS, port security, ship & cargo handling.</p>
+                </div>
+                <div class="card">
+                    <h4>👨‍💼 Designated Person Ashore (DPA)</h4>
+                    <p>Penanggung jawab ISM di perusahaan: ISM Code deep study, safety risk, internal audit, incident reporting.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background: linear-gradient(135deg, #f8f9fc, #e8eaf6);">
+            <h3>Keunggulan Pelatihan Kami</h3>
+            <p class="section-intro">Standar Politeknik Pelayaran dengan sertifikasi resmi KEMENHUB & STIP Jakarta</p>
+            <div class="services">
+                <div class="card">
+                    <h4>⚡ 70% Praktik - 30% Teori</h4>
+                    <p>Simulasi real: load/discharge simulation, accident case study, tug maneuver, logistic route mapping.</p>
+                </div>
+                <div class="card">
+                    <h4>👨‍🏫 Mentoring Praktisi Lapangan</h4>
+                    <p>Instruktur: Marine inspector, surveyor, superintendent, port authority, tug master bersertifikat.</p>
+                </div>
+                <div class="card">
+                    <h4>📚 Modul Berbasis IMO, STCW, SOLAS</h4>
+                    <p>Materi langsung dari regulasi internasional terbaru: MARPOL, ISM, ISPS Code.</p>
+                </div>
+                <div class="card">
+                    <h4>🎓 Sertifikat Resmi & Diakui</h4>
+                    <p>Sertifikat STIP Jakarta, penilaian kompetensi, materi PDF lengkap, training report.</p>
+                </div>
+                <div class="card">
+                    <h4>💼 Standarisasi SDM Profesional</h4>
+                    <p>Output SDM siap operasi laut & pelabuhan sesuai standar internasional.</p>
+                </div>
+                <div class="card">
+                    <h4>🔄 Pola Pelatihan Poltekpel</h4>
+                    <p>Opening class → Materi teori → Diskusi kasus → Praktik → Ujian → Sertifikasi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="gallery">
+            <h3>Galeri Kegiatan</h3>
+            <p class="section-intro">Dokumentasi kegiatan pelatihan, sertifikasi, dan penempatan crew kami.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">Training BST</div>
+                <div class="gallery-item">Workshop PLC</div>
+                <div class="gallery-item">Simulator ETO</div>
+                <div class="gallery-item">Penempatan Crew</div>
+                <div class="gallery-item">Sertifikasi STIP</div>
+                <div class="gallery-item">Praktik Towing</div>
+                <div class="gallery-item">Marine Survey</div>
+                <div class="gallery-item">Alumni Success</div>
+            </div>
+        </section>
+
+        <section class="section" style="background: linear-gradient(135deg, #0a1a3c 0%, #1a3a6c 100%); color: white;" id="verify">
+            <h3 style="color: white;">Verifikasi Sertifikat Pelatihan</h3>
+            <p class="section-intro" style="color: rgba(255,255,255,0.9);">Cek keaslian sertifikat pelatihan dari PT. Gemah Patria Bahari Bakti secara online. Sistem verifikasi kami menjamin integritas dan kredibilitas setiap peserta training.</p>
+            
+            <div style="max-width: 800px; margin: 50px auto; background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); padding: 50px; border-radius: 16px; border: 2px solid rgba(227, 178, 60, 0.3);">
+                <div style="text-align: center; margin-bottom: 40px;">
+                    <div style="font-size: 64px; margin-bottom: 20px;">🔐</div>
+                    <h4 style="font-size: 24px; margin-bottom: 15px; color: var(--gold);">Sistem Verifikasi Sertifikat</h4>
+                    <p style="opacity: 0.9; line-height: 1.8;">Setiap peserta yang telah menyelesaikan training di PT. Gemah Patria Bahari Bakti akan <strong>terdaftar permanen</strong> dalam database kami. Sertifikat yang kami terbitkan dilengkapi dengan <strong>nomor unik</strong> yang dapat diverifikasi kapan saja untuk memastikan keasliannya.</p>
+                </div>
+
+                <form id="verifyForm" style="margin-bottom: 30px;">
+                    <div class="form-group">
+                        <label style="color: white; font-weight: 600;">Nomor Sertifikat / ID Peserta *</label>
+                        <input type="text" id="certNumber" placeholder="Contoh: GPBB-2025-001234" required style="padding: 16px; font-size: 16px; text-align: center; letter-spacing: 1px; font-weight: 600;" />
+                    </div>
+                    
+                    <button type="submit" style="width: 100%; background: var(--gold); color: var(--navy); padding: 16px; border: none; border-radius: 8px; font-weight: 700; font-size: 16px; cursor: pointer; transition: all 0.3s;">
+                        🔍 CEK KEASLIAN SERTIFIKAT
+                    </button>
+                </form>
+
+                <div id="verifyResult" style="display: none; padding: 30px; background: white; border-radius: 12px; color: var(--navy);"></div>
+
+                <div style="margin-top: 40px; padding: 30px; background: rgba(227, 178, 60, 0.1); border-radius: 12px; border-left: 4px solid var(--gold);">
+                    <h5 style="color: var(--gold); font-size: 18px; margin-bottom: 15px;">✓ Jaminan Keaslian Sertifikat</h5>
+                    <ul style="line-height: 2; opacity: 0.95; padding-left: 20px;">
+                        <li><strong>Database Permanen</strong> - Data peserta tersimpan selamanya dan tidak dapat dimanipulasi</li>
+                        <li><strong>Nomor Unik Terenkripsi</strong> - Setiap sertifikat memiliki kode verifikasi yang unik</li>
+                        <li><strong>Verifikasi Real-Time</strong> - Pengecekan dapat dilakukan 24/7 melalui website</li>
+                        <li><strong>Informasi Lengkap</strong> - Nama, program, tanggal, dan status kelulusan dapat dikonfirmasi</li>
+                        <li><strong>Anti Pemalsuan</strong> - Sertifikat palsu tidak akan terdaftar dalam sistem kami</li>
+                    </ul>
+                </div>
+
+                <div style="margin-top: 30px; text-align: center; padding: 25px; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                    <p style="opacity: 0.9; margin-bottom: 15px;">Untuk perusahaan yang ingin memverifikasi kredensial calon karyawan:</p>
+                    <a href="https://wa.me/6281336677024?text=Saya%20ingin%20verifikasi%20sertifikat%20pelatihan" style="display: inline-block; background: white; color: var(--navy); padding: 12px 30px; border-radius: 8px; text-decoration: none; font-weight: 600; transition: all 0.3s;">
+                        📞 Hubungi Tim Verifikasi
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="registration" id="register">
+            <h3>Formulir Pendaftaran</h3>
+            <div class="form-container">
+                <form id="registrationForm">
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap *</label>
+                        <input type="text" id="name" name="name" required />
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">No. WhatsApp *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="081234567890" required />
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" />
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Program yang Diminati *</label>
+                        <select id="service" name="service" required>
+                            <option value="">-- Pilih Program --</option>
+                            <optgroup label="Crew Agency">
+                                <option value="crew-tanker">Crew Tanker</option>
+                                <option value="crew-cargo">Cargo & Bulk Carrier</option>
+                                <option value="crew-tugboat">Tugboat & Offshore</option>
+                                <option value="dokumen">Dokumen & Sertifikasi</option>
+                            </optgroup>
+                            <optgroup label="Pelatihan Maritim">
+                                <option value="bst">Basic Safety Training (BST)</option>
+                                <option value="plc">PLC & Automation</option>
+                                <option value="eto">ETO Marine Training</option>
+                                <option value="troubleshooting">Engine Room Troubleshooting</option>
+                                <option value="instrumentation">Instrumentation & Control</option>
+                                <option value="electrical">Electrical Marine System</option>
+                                <option value="scada">SCADA & HMI Programming</option>
+                            </optgroup>
+                            <optgroup label="Pelatihan Lanjutan">
+                                <option value="superintendent">Marine Superintendent</option>
+                                <option value="cargo-survey">Marine Cargo Survey</option>
+                                <option value="logistics">Logistics Management</option>
+                                <option value="investigation">Marine Accident Investigation</option>
+                                <option value="safety">Marine Safety Management</option>
+                                <option value="scm">Supply Chain Management</option>
+                                <option value="imdg">IMDG Code</option>
+                                <option value="imsbc">IMSBC Code</option>
+                                <option value="towing">Towing Master</option>
+                                <option value="pelabuhan">Kepelabuhanan</option>
+                                <option value="dpa">Designated Person Ashore (DPA)</option>
+                            </optgroup>
+                            <option value="other">Konsultasi / Lainnya</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Pesan / Pertanyaan</label>
+                        <textarea id="message" name="message" placeholder="Ceritakan latar belakang dan tujuan Anda..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="form-submit">Kirim Pendaftaran via WhatsApp</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h3>Hubungi Kami</h3>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/6281336677024" target="_blank">0813-3667-7024</a></p>
+                            <p><a href="https://wa.me/6282143264020" target="_blank">0821-4326-4020</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">👤</div>
+                        <div>
+                            <h4>PIC (Person In Charge)</h4>
+                            <p><strong>Rafael Sukirno, CE</strong></p>
+                            <p>Chief Engineer & Training Coordinator</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:gemahpatriabahari@gmail.com">gemahpatriabahari@gmail.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📸</div>
+                        <div>
+                            <h4>Instagram</h4>
+                            <p><a href="https://instagram.com/gemahpatriabahari" target="_blank">@gemahpatriabahari</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">🌐</div>
+                        <div>
+                            <h4>Website</h4>
+                            <p><a href="https://gemahpatriabahari.com" target="_blank">gemahpatriabahari.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Alamat Kantor</h4>
+                            <p>Jl. Tenggilis Utara V No.1</p>
+                            <p>RT/RW 01/04, Kel. Tenggilis Mejoyo</p>
+                            <p>Kecamatan Tenggilis Mejoyo</p>
+                            <p>Kota Surabaya, Jawa Timur</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 style="color: var(--navy); margin-bottom: 20px;">Jam Operasional</h4>
+                    <p style="color: var(--gray); margin-bottom: 10px;">Senin - Jumat: 08.00 - 17.00 WIB</p>
+                    <p style="color: var(--gray); margin-bottom: 10px;">Sabtu: 08.00 - 14.00 WIB</p>
+                    <p style="color: var(--gray);">Minggu & Libur: Tutup</p>
+                    
+                    <div style="margin-top: 30px; padding: 20px; background: var(--light); border-radius: 8px;">
+                        <h4 style="color: var(--navy); margin-bottom: 10px;">📞 Konsultasi Gratis</h4>
+                        <p style="color: var(--gray); font-size: 14px; margin-bottom: 15px;">Hubungi kami untuk konsultasi karir maritim dan program pelatihan yang sesuai dengan kebutuhan Anda.</p>
+                        <a href="https://wa.me/6281336677024?text=Halo%2C%20saya%20ingin%20konsultasi%20tentang%20program%20pelatihan" style="display: inline-block; background: #25d366; color: white; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: 600;">
+                            <i class="fab fa-whatsapp"></i> Chat via WhatsApp
+                        </a>
+                    </div>
+
+                    <div style="margin-top: 30px; padding: 20px; background: #fff3cd; border-radius: 8px; border-left: 4px solid #ffc107;">
+                        <h4 style="color: #856404; margin-bottom: 10px;">📋 Kerjasama Institusi</h4>
+                        <p style="color: #856404; font-size: 14px;">Bermitra dengan STIP Jakarta & PT. Wedelia Indah Utama untuk program pelatihan maritime bertaraf internasional.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 PT. Gemah Patria Bahari Bakti - All Rights Reserved</p>
+        <p style="margin-top: 10px; font-size: 14px;">Crew Agency Resmi | Maritime Training Provider | Engineering Education</p>
+        <p style="margin-top: 10px; font-size: 12px; opacity: 0.7;">Sertifikasi STIP Jakarta | KEMENHUB | ISO Certified</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('mainNav');
+            const toggle = document.querySelector('.menu-toggle');
+            const isActive = nav.classList.toggle('active');
+            toggle.setAttribute('aria-expanded', isActive);
+        }
+        
+        // Close menu when clicking a link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mainNav').classList.remove('active');
+                document.querySelector('.menu-toggle').setAttribute('aria-expanded', 'false');
+            });
+        });
+        
+        // WhatsApp Form Integration
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const service = document.getElementById('service').options[document.getElementById('service').selectedIndex].text;
+            const message = document.getElementById('message').value;
+            
+            const whatsappMessage = `*PENDAFTARAN BARU - PT GEMAH PATRIA BAHARI BAKTI*
+
+*Nama:* ${name}
+*No. HP:* ${phone}
+*Email:* ${email || '-'}
+*Program:* ${service}
+*Pesan:*
+${message || '-'}
+
+_Dikirim melalui website gemahpatriabahari.com_`;
+            
+            const whatsappURL = `https://wa.me/6281336677024?text=${encodeURIComponent(whatsappMessage)}`;
+            window.open(whatsappURL, '_blank');
+        });
+
+        // Certificate Verification System
+        document.getElementById('verifyForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const certNumber = document.getElementById('certNumber').value.trim().toUpperCase();
+            const resultDiv = document.getElementById('verifyResult');
+            
+            // Show loading
+            resultDiv.style.display = 'block';
+            resultDiv.innerHTML = `
+                <div style="text-align: center; padding: 20px;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">⏳</div>
+                    <p style="color: var(--gray);">Memverifikasi sertifikat...</p>
+                </div>
+            `;
+            
+            // Simulate verification (In production, this would call your actual database)
+            setTimeout(() => {
+                // Demo database - Replace with actual API call
+                const demoDatabase = {
+                    'GPBB-2025-001234': {
+                        name: 'John Doe',
+                        program: 'Basic Safety Training (BST)',
+                        date: '15 Januari 2025',
+                        status: 'Lulus',
+                        instructor: 'Capt. Budi Santoso',
+                        grade: 'A'
+                    },
+                    'GPBB-2025-005678': {
+                        name: 'Jane Smith',
+                        program: 'Marine Superintendent',
+                        date: '20 Februari 2025',
+                        status: 'Lulus',
+                        instructor: 'Rafael Sukirno, CE',
+                        grade: 'A'
+                    }
+                };
+                
+                const certData = demoDatabase[certNumber];
+                
+                if (certData) {
+                    // Certificate found - VALID
+                    resultDiv.innerHTML = `
+                        <div style="text-align: center; border-bottom: 2px solid var(--gold); padding-bottom: 20px; margin-bottom: 20px;">
+                            <div style="font-size: 64px; color: #10b981; margin-bottom: 10px;">✓</div>
+                            <h4 style="color: #10b981; font-size: 24px; margin-bottom: 10px;">SERTIFIKAT VALID</h4>
+                            <p style="color: var(--gray);">Sertifikat ini terdaftar resmi dalam database kami</p>
+                        </div>
+                        
+                        <div style="text-align: left;">
+                            <div style="margin-bottom: 15px; padding: 15px; background: var(--light); border-radius: 8px;">
+                                <strong style="color: var(--navy);">Nama Peserta:</strong><br>
+                                <span style="color: var(--gray); font-size: 18px;">${certData.name}</span>
+                            </div>
+                            
+                            <div style="margin-bottom: 15px; padding: 15px; background: var(--light); border-radius: 8px;">
+                                <strong style="color: var(--navy);">Program Pelatihan:</strong><br>
+                                <span style="color: var(--gray); font-size: 18px;">${certData.program}</span>
+                            </div>
+                            
+                            <div style="margin-bottom: 15px; padding: 15px; background: var(--light); border-radius: 8px;">
+                                <strong style="color: var(--navy);">Tanggal Kelulusan:</strong><br>
+                                <span style="color: var(--gray); font-size: 18px;">${certData.date}</span>
+                            </div>
+                            
+                            <div style="margin-bottom: 15px; padding: 15px; background: var(--light); border-radius: 8px;">
+                                <strong style="color: var(--navy);">Instruktur:</strong><br>
+                                <span style="color: var(--gray); font-size: 18px;">${certData.instructor}</span>
+                            </div>
+                            
+                            <div style="margin-bottom: 15px; padding: 15px; background: var(--light); border-radius: 8px;">
+                                <strong style="color: var(--navy);">Status:</strong><br>
+                                <span style="color: #10b981; font-size: 18px; font-weight: 600;">${certData.status} (Grade: ${certData.grade})</span>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 25px; padding: 20px; background: #f0fdf4; border-radius: 8px; border-left: 4px solid #10b981;">
+                            <p style="color: #065f46; font-size: 14px; margin: 0;">
+                                <strong>✓ Terverifikasi:</strong> Sertifikat ini asli dan terdaftar resmi dalam sistem PT. Gemah Patria Bahari Bakti. 
+                                Untuk informasi lebih lanjut, hubungi tim kami.
+                            </p>
+                        </div>
+                    `;
+                } else {
+                    // Certificate not found - INVALID
+                    resultDiv.innerHTML = `
+                        <div style="text-align: center; border-bottom: 2px solid #ef4444; padding-bottom: 20px; margin-bottom: 20px;">
+                            <div style="font-size: 64px; color: #ef4444; margin-bottom: 10px;">✗</div>
+                            <h4 style="color: #ef4444; font-size: 24px; margin-bottom: 10px;">SERTIFIKAT TIDAK VALID</h4>
+                            <p style="color: var(--gray);">Nomor sertifikat tidak ditemukan dalam database kami</p>
+                        </div>
+                        
+                        <div style="padding: 20px; background: #fef2f2; border-radius: 8px; border-left: 4px solid #ef4444;">
+                            <p style="color: #991b1b; margin-bottom: 15px;">
+                                <strong>⚠️ Peringatan:</strong> Nomor sertifikat <strong>${certNumber}</strong> tidak terdaftar dalam sistem kami.
+                            </p>
+                            <p style="color: #991b1b; font-size: 14px; margin: 0;">
+                                Kemungkinan penyebab:<br>
+                                • Nomor sertifikat salah atau typo<br>
+                                • Sertifikat palsu / tidak resmi<br>
+                                • Peserta belum terdaftar dalam sistem<br><br>
+                                Jika Anda yakin sertifikat ini asli, silakan hubungi tim kami untuk klarifikasi.
+                            </p>
+                        </div>
+                        
+                        <div style="margin-top: 20px; text-align: center;">
+                            <a href="https://wa.me/6281336677024?text=Saya%20ingin%20klarifikasi%20sertifikat%20nomor%20${certNumber}" 
+                               style="display: inline-block; background: var(--navy); color: white; padding: 12px 30px; border-radius: 8px; text-decoration: none; font-weight: 600;">
+                                📞 Hubungi Tim Verifikasi
+                            </a>
+                        </div>
+                    `;
+                }
+            }, 1500);
+        });
+    </script>
+</body>
+</html>
